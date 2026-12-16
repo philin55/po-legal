@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PO 支持页面</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif; max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; line-height: 1.75; color: #1c1c1e; background: #f7f8fa; }
+  main { background: #fff; border-radius: 16px; padding: 28px 24px; box-shadow: 0 2px 16px rgba(0,0,0,.06); }
+  h1 { font-size: 28px; margin: 0 0 6px; }
+  h2 { font-size: 19px; margin-top: 26px; }
+  .sub { color: #6b7280; font-size: 14px; margin-bottom: 20px; }
+  a { color: #2563eb; }
+  code { background: #f2f4f7; padding: 1px 6px; border-radius: 4px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>PO 支持页面</h1>
+  <p class="sub">极简本地记账 · iPhone（iOS 17 及以上）</p>
+
+  <h2>联系我们</h2>
+  <p>遇到问题、发现 Bug 或有功能建议，请发送邮件至：<a href="mailto:linhong827@outlook.com">linhong827@outlook.com</a>，我们会尽快回复。</p>
+
+  <h2>常见问题</h2>
+
+  <h2>如何导入微信 / 支付宝账单？</h2>
+  <p>在微信 / 支付宝中导出账单 CSV 文件并保存到“文件”App，然后打开 PO →「更多」→「数据」→「导入微信 / 支付宝账单」→ 选择文件，确认预览后点击导入。系统会自动识别编码、匹配分类与账户，并对重复记录去重。</p>
+
+  <h2>如何用快捷指令 / 轻点背面快速记账？</h2>
+  <p>打开“快捷指令”App，新建快捷指令，添加动作「打开 URL」并填写 <code>charge://add</code>，然后在“设置 → 辅助功能 → 触控 → 轻点背面”中绑定该快捷指令即可。</p>
+  <p>如需截图自动识别记账：新建快捷指令，依次添加“获取最新截屏”、PO 的「识别账单截图并记账」、以及“删除照片”（传入截屏），绑定到轻点背面或操作按钮。</p>
+
+  <h2>如何用 Siri 记账？</h2>
+  <p>对 Siri 说“用 PO 记一笔”，按提示补充金额和分类即可。也可以在快捷指令 App 中直接使用「记一笔」动作。</p>
+
+  <h2>数据保存在哪里？如何换机迁移？</h2>
+  <p>所有数据只保存在你的 iPhone 本地，不上传服务器。换机前请在「更多 → 数据 → 导出数据 / 备份」导出 JSON 备份并保存到“文件”或 iCloud 云盘妥善保管。</p>
+
+  <h2>为什么导入账单后有的记录被跳过了？</h2>
+  <p>导入预览页会显示原因：已导入过的交易按交易单号跳过；与之前手动记账同方向、同金额且 24 小时内的记录会一对一抵消跳过；不计收支、已关闭或失败的交易会被忽略。</p>
+
+  <h2>如何隐藏余额和收入？</h2>
+  <p>在首页汇总卡或统计页点击眼睛图标，或在「配置」页打开“隐藏结余与收入（余额隐私）”开关。启用后需要密码/面容解锁吗？不需要，仅做界面隐藏。</p>
+
+  <h2>如何添加自定义分类或账户？</h2>
+  <p>打开「更多」→「分类与账户」→「分类管理 / 账户管理」，点击右上角 + 即可添加名称、图标、颜色或类型。</p>
+
+  <h2>如何创建多个账本？</h2>
+  <p>在账单页左上角点击账本名称 →「管理账本…」，或「更多」→「账本管理」，点击 + 新建账本并选择图标和颜色；点击账本即可切换，各账本数据互相独立。</p>
+</main>
+</body>
+</html>
